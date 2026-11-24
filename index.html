@@ -36,10 +36,10 @@
 
 <section id="fr" lang="fr">
   <h1>Politique de confidentialité de SayMore</h1>
-  <p class="updated">Dernière mise à jour : 23 novembre 2026</p>
+  <p class="updated">Dernière mise à jour : 24 novembre 2026</p>
 
   <div class="summary">
-    <p><strong>En bref.</strong> SayMore ne vous demande aucun compte. Vos réponses, vos phrases, votre progression et les enregistrements de votre voix restent sur votre iPhone. Votre voix est transformée en texte par votre téléphone lui-même et n'est jamais envoyée. Deux choses seulement quittent votre téléphone : ce qui sert à l'abonnement SayMore Premium, via Apple et RevenueCat, et, <strong>seulement si vous l'acceptez</strong>, le texte de vos conversations avec l'IA, via Supabase et OpenRouter, que SayMore ne garde pas.</p>
+    <p><strong>En bref.</strong> SayMore ne vous demande aucun compte. Vos réponses, vos phrases, votre progression et les enregistrements de votre voix restent sur votre iPhone. Votre voix est transformée en texte par votre téléphone lui-même et n'est jamais envoyée. Deux choses seulement quittent votre téléphone : ce qui sert à l'abonnement SayMore Premium, via Apple et RevenueCat, et, <strong>seulement si vous l'acceptez</strong>, le texte de vos conversations avec l'IA, via Supabase et OpenRouter, que SayMore ne garde pas (les répliques de l'IA passent aussi par DeepInfra, qui en fait le son).</p>
   </div>
 
   <h2>1. Qui est responsable de vos données</h2>
@@ -98,11 +98,13 @@
     <li>les répliques précédentes de la conversation en cours ;</li>
     <li>ce qui aide l'IA à vous répondre : votre niveau, votre objectif, le thème, la phrase du jour et les expressions du thème, la langue de l'app et la langue apprise.</li>
   </ul>
+  <p><strong>Pour la voix de l'IA :</strong> chaque réplique écrite par l'IA repart, seule, pour être dite avec la voix naturelle de l'app (une fois en vitesse normale, une fois en lent si vous touchez « Lentement »). Seul le texte de cette réplique part : jamais ce que vous avez dit ni votre voix. Le son revient sur votre téléphone et y reste avec la conversation.</p>
   <p><strong>Ne part jamais :</strong> l'enregistrement de votre voix, votre prénom, votre tranche d'âge, vos autres réponses et votre progression.</p>
   <p><strong>Vers qui :</strong></p>
   <ul>
     <li><strong>Supabase</strong> (Supabase, Inc. ; le projet de SayMore est hébergé dans l'Union européenne, en Irlande) fait le passage vers l'IA. Au premier envoi, Supabase crée pour le téléphone une <strong>identité invisible</strong>, générée au hasard, sans inscription, sans e-mail ni mot de passe. Pour chaque demande, Supabase note, sous cette identité : l'heure, l'étape (par exemple la mise en situation d'un parcours), le résultat (réponse, erreur, quota atteint…), la durée, le modèle utilisé et le coût, ainsi que quelques chiffres sur la réponse (nombre de mots, correction ou non, points de l'objectif cochés ou non, niveau choisi dans l'app) et un numéro de conversation tiré au hasard. Il ne note ni ce que vous avez dit, ni la réponse de l'IA. Voir la <a href="https://supabase.com/privacy">politique de confidentialité de Supabase</a>.</li>
     <li><strong>OpenRouter</strong> (OpenRouter, Inc., États-Unis) transmet le texte au modèle d'IA et renvoie sa réponse. L'enregistrement des demandes est désactivé sur le compte de SayMore : OpenRouter ne garde pas le texte. Voir la <a href="https://openrouter.ai/privacy">politique de confidentialité d'OpenRouter</a>.</li>
+    <li><strong>DeepInfra</strong> (Deep Infra, Inc., États-Unis) reçoit, via OpenRouter, le texte des répliques écrites par l'IA, et en fait le son avec la voix Kokoro. Elle ne reçoit ni ce que vous avez dit, ni l'identité du téléphone. Voir la <a href="https://deepinfra.com/privacy">politique de confidentialité de DeepInfra</a>.</li>
     <li><strong>Le fournisseur du modèle d'IA</strong>, aujourd'hui Anthropic (modèle Claude, Anthropic PBC, États-Unis), écrit la réponse. SayMore n'envoie ses demandes qu'à des fournisseurs qui ne se servent pas de ces textes pour entraîner leurs modèles ; le fournisseur peut les garder une durée limitée, pour la sécurité et la lutte contre les abus, selon sa <a href="https://www.anthropic.com/legal/privacy">politique de confidentialité</a>. Si SayMore change de fournisseur, cette page le dira.</li>
     <li><strong>RevenueCat</strong> est interrogé par le passage, sous la même identité, pour vérifier que le téléphone est Premium (section 4).</li>
   </ul>
@@ -110,7 +112,7 @@
   <p><strong>Base légale :</strong> votre consentement, que vous pouvez retirer à tout moment, sans effet sur ce qui a déjà été traité.</p>
 
   <h3>Transferts hors de l'Union européenne</h3>
-  <p>RevenueCat, Apple, OpenRouter et le fournisseur du modèle d'IA peuvent traiter ces données aux États-Unis. Ces transferts sont encadrés par les garanties prévues par le Règlement général sur la protection des données (RGPD), décrites dans leurs politiques de confidentialité respectives.</p>
+  <p>RevenueCat, Apple, OpenRouter, DeepInfra et le fournisseur du modèle d'IA peuvent traiter ces données aux États-Unis. Ces transferts sont encadrés par les garanties prévues par le Règlement général sur la protection des données (RGPD), décrites dans leurs politiques de confidentialité respectives.</p>
 
   <h2>6. Combien de temps les données sont conservées</h2>
   <ul>
@@ -119,6 +121,7 @@
     <li><strong>Chez Apple :</strong> l'historique de vos achats est conservé par Apple selon sa propre politique.</li>
     <li><strong>Chez Supabase :</strong> les notes de chaque demande à l'IA sont effacées automatiquement après 12 mois. L'identité invisible du téléphone, qui n'est qu'un identifiant au hasard, est gardée tant que l'app s'en sert.</li>
     <li><strong>Chez OpenRouter :</strong> le texte des conversations n'est pas gardé.</li>
+    <li><strong>Chez DeepInfra :</strong> le texte des répliques de l'IA n'est pas gardé une fois le son fait, selon sa politique.</li>
     <li><strong>Chez le fournisseur du modèle d'IA :</strong> le texte peut être gardé une durée limitée, pour la sécurité, selon sa politique, sans servir à entraîner ses modèles.</li>
   </ul>
 
@@ -146,10 +149,10 @@
 
 <section id="en" lang="en">
   <h1>SayMore Privacy Policy</h1>
-  <p class="updated">Last updated: November 23, 2026</p>
+  <p class="updated">Last updated: November 24, 2026</p>
 
   <div class="summary">
-    <p><strong>In short.</strong> SayMore asks you for no account. Your answers, your phrases, your progress and the recordings of your voice stay on your iPhone. Your voice is turned into text by your phone itself and is never sent. Only two things leave your phone: what the SayMore Premium subscription needs, through Apple and RevenueCat, and, <strong>only if you agree</strong>, the text of your conversations with the AI, through Supabase and OpenRouter, which SayMore does not keep.</p>
+    <p><strong>In short.</strong> SayMore asks you for no account. Your answers, your phrases, your progress and the recordings of your voice stay on your iPhone. Your voice is turned into text by your phone itself and is never sent. Only two things leave your phone: what the SayMore Premium subscription needs, through Apple and RevenueCat, and, <strong>only if you agree</strong>, the text of your conversations with the AI, through Supabase and OpenRouter, which SayMore does not keep (the AI's lines also go through DeepInfra, which turns them into sound).</p>
   </div>
 
   <h2>1. Who is responsible for your data</h2>
@@ -208,11 +211,13 @@
     <li>the previous lines of the current conversation;</li>
     <li>what helps the AI answer you: your level, your goal, the theme, the phrase of the day and the theme's expressions, the app's language and the language you learn.</li>
   </ul>
+  <p><strong>For the AI's voice:</strong> each line written by the AI goes out again, on its own, to be spoken with the app's natural voice (once at normal speed, once slowly if you tap “Slowly”). Only the text of that line leaves: never what you said nor your voice. The sound comes back to your phone and stays there with the conversation.</p>
   <p><strong>Never leaves:</strong> the recording of your voice, your first name, your age range, your other answers and your progress.</p>
   <p><strong>To whom:</strong></p>
   <ul>
     <li><strong>Supabase</strong> (Supabase, Inc.; SayMore's project is hosted in the European Union, in Ireland) is the gateway to the AI. With the first message, Supabase creates an <strong>invisible identity</strong> for the phone, randomly generated, with no sign-up, no email and no password. For each request, Supabase notes under this identity: the time, the step (for example a path's role play), the outcome (answer, error, quota reached…), the duration, the model used and the cost, as well as a few numbers about the answer (number of words, correction or not, points of the goal ticked or not, level chosen in the app) and a conversation number drawn at random. It notes neither what you said nor the AI's answer. See <a href="https://supabase.com/privacy">Supabase's privacy policy</a>.</li>
     <li><strong>OpenRouter</strong> (OpenRouter, Inc., United States) passes the text on to the AI model and sends its answer back. Request logging is turned off on SayMore's account: OpenRouter does not keep the text. See <a href="https://openrouter.ai/privacy">OpenRouter's privacy policy</a>.</li>
+    <li><strong>DeepInfra</strong> (Deep Infra, Inc., United States) receives, through OpenRouter, the text of the lines written by the AI, and turns it into sound with the Kokoro voice. It receives neither what you said nor the phone's identity. See <a href="https://deepinfra.com/privacy">DeepInfra's privacy policy</a>.</li>
     <li><strong>The AI model's provider</strong>, today Anthropic (the Claude model, Anthropic PBC, United States), writes the answer. SayMore only sends its requests to providers that do not use these texts to train their models; the provider may keep them for a limited time, for safety and to prevent abuse, according to its <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>. If SayMore changes provider, this page will say so.</li>
     <li><strong>RevenueCat</strong> is asked by the gateway, under the same identity, whether the phone is Premium (section 4).</li>
   </ul>
@@ -220,7 +225,7 @@
   <p><strong>Legal basis:</strong> your consent, which you can withdraw at any time, without affecting what was already processed.</p>
 
   <h3>Transfers outside the European Union</h3>
-  <p>RevenueCat, Apple, OpenRouter and the AI model's provider may process this data in the United States. These transfers are covered by the safeguards provided for by the General Data Protection Regulation (GDPR), described in their respective privacy policies.</p>
+  <p>RevenueCat, Apple, OpenRouter, DeepInfra and the AI model's provider may process this data in the United States. These transfers are covered by the safeguards provided for by the General Data Protection Regulation (GDPR), described in their respective privacy policies.</p>
 
   <h2>6. How long data is kept</h2>
   <ul>
@@ -229,6 +234,7 @@
     <li><strong>At Apple:</strong> your purchase history is kept by Apple according to its own policy.</li>
     <li><strong>At Supabase:</strong> the notes of each request to the AI are erased automatically after 12 months. The phone's invisible identity, which is only a random identifier, is kept as long as the app uses it.</li>
     <li><strong>At OpenRouter:</strong> the text of conversations is not kept.</li>
+    <li><strong>At DeepInfra:</strong> the text of the AI's lines is not kept once the sound is made, according to its policy.</li>
     <li><strong>At the AI model's provider:</strong> the text may be kept for a limited time, for safety, according to its policy, without being used to train its models.</li>
   </ul>
 
