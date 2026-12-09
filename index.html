@@ -28,6 +28,10 @@
     nav.lang { display: flex; gap: 8px; margin-bottom: 28px; }
     nav.lang a { padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; font-size: .95rem; }
     section + section { margin-top: 64px; padding-top: 32px; border-top: 2px solid var(--line); }
+    nav.lang a[aria-current="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+    /* One language at a time once the script has picked it (#fr or #en, else the browser's language). */
+    html.one-lang section[lang] { display: none; }
+    html.one-lang.show-fr section#fr, html.one-lang.show-en section#en { display: block; margin-top: 0; padding-top: 0; border-top: 0; }
   </style>
 </head>
 <body>
@@ -36,7 +40,7 @@
 
 <section id="fr" lang="fr">
   <h1>Politique de confidentialité de SayMore</h1>
-  <p class="updated">Dernière mise à jour : 1er décembre 2026</p>
+  <p class="updated">Dernière mise à jour : 9 décembre 2026</p>
 
   <div class="summary">
     <p><strong>En bref.</strong> SayMore ne vous demande aucun compte. Vos réponses, vos phrases, votre progression et les enregistrements de votre voix restent sur votre iPhone. Votre voix est transformée en texte par votre téléphone lui-même et n'est jamais envoyée. Ce qui quitte votre téléphone se limite à : la vérification des mises à jour de l'app, via Expo ; ce qui sert à l'abonnement SayMore Premium, via Apple et RevenueCat ; et, <strong>seulement si vous l'acceptez</strong>, le texte de vos conversations avec l'IA, via Supabase et OpenRouter, que SayMore ne garde pas (les répliques de l'IA passent aussi par DeepInfra, qui en fait le son).</p>
@@ -154,7 +158,7 @@
 
 <section id="en" lang="en">
   <h1>SayMore Privacy Policy</h1>
-  <p class="updated">Last updated: December 1, 2026</p>
+  <p class="updated">Last updated: December 9, 2026</p>
 
   <div class="summary">
     <p><strong>In short.</strong> SayMore asks you for no account. Your answers, your phrases, your progress and the recordings of your voice stay on your iPhone. Your voice is turned into text by your phone itself and is never sent. What leaves your phone is limited to: the check for app updates, through Expo; what the SayMore Premium subscription needs, through Apple and RevenueCat; and, <strong>only if you agree</strong>, the text of your conversations with the AI, through Supabase and OpenRouter, which SayMore does not keep (the AI's lines also go through DeepInfra, which turns them into sound).</p>
@@ -270,5 +274,28 @@
   <p>FALCO – <a href="mailto:contact@blackcatmatters.com">contact@blackcatmatters.com</a></p>
 </section>
 </main>
+<script>
+  (function () {
+    var root = document.documentElement;
+    function pick() {
+      var h = location.hash.replace('#', '');
+      if (h === 'fr' || h === 'en') return h;
+      return (navigator.language || '').toLowerCase().indexOf('fr') === 0 ? 'fr' : 'en';
+    }
+    function show() {
+      var l = pick();
+      root.classList.add('one-lang');
+      root.classList.remove('show-fr', 'show-en');
+      root.classList.add('show-' + l);
+      root.lang = l;
+      document.querySelectorAll('nav.lang a').forEach(function (a) {
+        a.setAttribute('aria-current', a.getAttribute('hreflang') === l ? 'true' : 'false');
+      });
+      window.scrollTo(0, 0);
+    }
+    window.addEventListener('hashchange', show);
+    show();
+  })();
+</script>
 </body>
 </html>
