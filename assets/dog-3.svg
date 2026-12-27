@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 310" width="240" height="310">
+<path d="M 155.4 290 Q 224 294 214 241.5" fill="none" stroke="#F2B650" stroke-width="26" stroke-linecap="round"/>
+<ellipse cx="66.1" cy="264.1" rx="28.5" ry="39.9" fill="#C9822F"/><ellipse cx="157.9" cy="264.1" rx="28.5" ry="39.9" fill="#C9822F"/>
+<path d="M 70 95.5 C 63.7 199.8 50 262 62.4 300 L 161.6 300 C 174 262 160.3 199.8 154 95.5 Z" fill="#F2B650"/>
+<path d="M 86 95.5 C 78.4 199.8 99.4 245.6 112 254 C 124.6 245.6 145.6 199.8 138 95.5 Z" fill="#FFF3D6"/>
+<path d="M 89.7 216.4 L 89.7 291.4" stroke="#F2B650" stroke-width="27.7" stroke-linecap="round"/><ellipse cx="87.7" cy="293.5" rx="19.3" ry="11.3" fill="#FFF3D6"/>
+<path d="M 134.3 216.4 L 134.3 291.4" stroke="#F2B650" stroke-width="27.7" stroke-linecap="round"/><ellipse cx="136.3" cy="293.5" rx="19.3" ry="11.3" fill="#FFF3D6"/>
+<path d="M 70.8 114.5 Q 112 131.5 153.2 114.5" fill="none" stroke="#FF6F66" stroke-width="9" stroke-linecap="round"/>
+<path d="M 110.9 142.6 L 123.1 149.5 L 121 137.3 Z" fill="#72A7FF"/><ellipse cx="112" cy="134.1" rx="12.2" ry="10.6" fill="#72A7FF"/>
+<ellipse cx="112" cy="68" rx="53" ry="50" fill="#F2B650"/>
+<ellipse cx="112" cy="89" rx="27.6" ry="22.5" fill="#FFF3D6"/>
+<path d="M 85.5 23 C 56.3 12 26.8 48 39.2 110 C 44.1 120 69.6 120 70.7 75.3 C 71.7 43 79.1 37 85.5 23 Z" fill="#C9822F"/>
+<path d="M 138.5 23 C 167.7 12 197.2 48 184.8 110 C 179.9 120 154.4 120 153.3 75.3 C 152.3 43 144.9 37 138.5 23 Z" fill="#C9822F"/>
+<path d="M 81.3 67 Q 88.7 54 96.1 67" fill="none" stroke="#0B2345" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M 127.9 67 Q 135.3 54 142.7 67" fill="none" stroke="#0B2345" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M 106.2 93.5 L 106.2 100 Q 112 111 117.8 100 L 117.8 93.5 Z" fill="#FF6F66"/>
+<path d="M 98.8 90 Q 105.6 98.5 112 90 Q 118.4 98.5 125.2 90" fill="none" stroke="#0B2345" stroke-width="3.4" stroke-linecap="round"/>
+<ellipse cx="112" cy="78" rx="8.5" ry="6.5" fill="#0B2345"/></svg>
