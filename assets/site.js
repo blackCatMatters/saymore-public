@@ -37,3 +37,28 @@
   addEventListener('resize', mark);
   mark();
 })();
+
+// Phones and tablets: a button opens and closes the links of the bar.
+(function () {
+  var header = document.querySelector('header');
+  var bar = header && header.querySelector('.wrap');
+  if (!bar || !bar.querySelector('nav.parts')) return;
+  var button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'menu-button';
+  button.innerHTML = '<i></i><i></i><i></i>';
+  bar.appendChild(button);
+  header.classList.add('menu');
+  function set(open) {
+    header.classList.toggle('open', open);
+    button.setAttribute('aria-expanded', String(open));
+    button.setAttribute('aria-label', 'Menu');
+  }
+  button.addEventListener('click', function () { set(!header.classList.contains('open')); });
+  header.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+  document.addEventListener('click', function (e) { if (!header.contains(e.target)) set(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && header.classList.contains('open')) { set(false); button.focus(); }
+  });
+  set(false);
+})();
