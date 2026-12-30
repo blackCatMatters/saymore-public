@@ -28,15 +28,15 @@
   <a class="skip" href="#main">Aller au contenu</a>
   <header><div class="wrap">
     <a class="mark" href="#top"><img class="bub" src="assets/bubbles.png" width="246" height="184" alt=""><img src="assets/wordmark.png" width="360" height="102" alt="SayMore"></a>
-    <nav class="parts" aria-label="Dans la page"><a href="#doubts">L’app</a><a href="#premium">Gratuit et Premium</a><a href="#faq">Questions</a><a href="assistance/">Assistance</a></nav>
+    <nav class="parts" aria-label="Dans la page"><a href="#how">L’app</a><a href="#premium">Gratuit et Premium</a><a href="#faq">Questions</a><a href="assistance/">Assistance</a></nav>
     <a class="lang" lang="en" hreflang="en" href="en/">English</a>
   </div></header>
 
   <main id="main">
     <div class="hero"><div class="wrap">
       <div>
-        <h1>Parlez anglais, une phrase à la fois.</h1>
-        <p class="lead">Chaque jour, SayMore vous donne une phrase utile en anglais. Vous l’écoutez, vous la comprenez, vous la dites à voix haute. Une minute suffit.</p>
+        <h1>Vous avez une minute ? <em>Votre anglais vous dira merci.</em></h1>
+        <p class="lead">SayMore est l’app qui vous fait parler anglais, une phrase par jour. Vous l’écoutez, vous la comprenez, vous la dites à voix haute. Et demain, vous en savez une de plus.</p>
         <span class="cta when-soon">Bientôt sur l’App Store</span><a class="cta when-live" href="https://apps.apple.com/app/id6825718976">Télécharger dans l’App Store</a>
         <p class="small muted">Pour iPhone. La phrase du jour est gratuite, sans compte à créer.</p>
       </div>
@@ -49,16 +49,24 @@
           </defs>
           <use href="#coral" fill="#FF6F66"/><use href="#blue" fill="#72A7FF"/>
           <use href="#blue" fill="#9A70D2" clip-path="url(#cut)"/>
-          <g fill="none" stroke="#0B2345" stroke-linecap="round" stroke-width="15">
-            <path d="M222 116Q248 82 274 116"/><path d="M508 334Q532 304 556 334"/>
-            <path d="M464 58L488 98M536 24L532 74M610 58L576 100"/>
-          </g>
+          <path d="M560 96L596 40M596 128L640 97M612 168L644 165" fill="none" stroke="#0B2345" stroke-linecap="round" stroke-width="13"/>
         </svg>
-        <div class="en"><p class="phrase" id="phrase" lang="en"><span data-from="0.14" data-to="0.265">Would</span> <span data-from="0.315" data-to="0.39">you</span> <span data-from="0.44" data-to="0.765">mind</span> <span data-from="0.865" data-to="1.115">showing</span> <span data-from="1.14" data-to="1.24">me</span> <span data-from="1.29" data-to="1.39">on</span> <span data-from="1.39" data-to="1.44">the</span> <span data-from="1.49" data-to="1.941">map?</span></p>
-          <button class="play" type="button" data-sound="assets/map.m4a" aria-describedby="phrase">Écouter</button></div>
-        <div class="fr" lang="fr">Ça vous dérange de me montrer sur la carte ?</div>
+        <div class="phone tilt"><img src="assets/screens/today.webp" width="640" height="1385" fetchpriority="high" alt="L’écran d’accueil de SayMore, avec la phrase du jour et sa traduction">
+          <p class="phrase" id="phrase" lang="en"><span data-from="0.14" data-to="0.265">Would</span> <span data-from="0.315" data-to="0.39">you</span> <span data-from="0.44" data-to="0.765">mind</span> <span data-from="0.865" data-to="1.115">showing</span> <span data-from="1.14" data-to="1.24">me</span> <span data-from="1.29" data-to="1.39">on</span> <span data-from="1.39" data-to="1.44">the</span> <span data-from="1.49" data-to="1.941">map?</span></p>
+          <button class="tap" type="button" data-sound="assets/map.m4a" aria-describedby="phrase" aria-label="Écouter la phrase du jour"></button></div>
+        <button class="play" type="button" data-sound="assets/map.m4a" aria-describedby="phrase">Écouter la phrase</button>
       </div>
     </div><img class="pup" src="assets/dog-1.svg" width="150" height="150" alt=""></div>
+
+    <div class="how" id="how"><div class="wrap">
+      <div>
+        <h2>Une minute dans SayMore</h2>
+        <p class="intro">Pas de leçon interminable. Une phrase que vous pourrez vraiment dire, et tout ce qu’il faut pour la retenir.</p>
+        <ol><li><h3>Vous l’écoutez</h3><p>Une voix naturelle vous dit la phrase. Réécoutez-la autant que vous voulez.</p></li><li><h3>Vous la comprenez</h3><p>La traduction, le mot à mot, un exemple et un petit point de grammaire.</p></li><li><h3>Vous vous en servez</h3><p>Dites-la à voix haute. Elle est à vous, prête pour la vraie vie.</p></li></ol>
+        <p class="small muted">Écrans montrés en anglais. L’app s’affiche aussi en français.</p>
+      </div>
+      <div class="pair"><div class="phone"><img src="assets/screens/meaning.webp" width="640" height="1385" loading="lazy" alt="La traduction de la phrase et son mot à mot"></div><div class="phone"><img src="assets/screens/done.webp" width="640" height="1385" loading="lazy" alt="Fin de la minute : un soleil et la phrase que vous savez dire"></div></div>
+    </div></div>
 
     <div class="doubts" id="doubts"><div class="wrap">
       <h2>Qu’est-ce qui vous retient de parler ?</h2>
@@ -70,15 +78,11 @@
       <div class="wrap">
         <div class="text">
           <p class="said">« Je n’ai pas le temps »</p>
-          <h2>Une minute, et c’est fait</h2>
-          <p>Une seule phrase par jour : son sens, le mot à mot, un exemple, un petit point de grammaire. C’est court, et c’est complet.</p>
-          <p>Envie de continuer ? Passez à 5 ou 15 minutes. Sinon, à demain.</p>
+          <h2>Moins long qu’un café</h2>
+          <p>Une seule phrase par jour : son sens, le mot à mot, un exemple, un petit point de grammaire. Une minute, c’est gratuit, et c’est complet.</p>
+          <p>Envie de continuer ? Passez à 5 minutes d’exercices ou à 15 minutes de pratique, avec Premium. Sinon, à demain.</p>
         </div>
-        <div class="card steps">
-          <div><b>1 min · Apprendre</b><span class="tag">Gratuit</span><p class="muted">La phrase du jour</p><i style="width:6.67%;background:var(--honey)"></i></div>
-          <div><b>5 min · Explorer</b><span class="tag p">Premium</span><p class="muted">Le thème et ses exercices</p><i style="width:33.3%;background:#3FA374"></i></div>
-          <div><b>15 min · Pratiquer</b><span class="tag p">Premium</span><p class="muted">Prononcer, parler avec l’IA, réviser</p><i style="width:100%;background:var(--coral)"></i></div>
-        </div>
+        <div class="phone"><img src="assets/screens/durations.webp" width="640" height="1385" loading="lazy" alt="Le choix de la durée : 1 minute pour apprendre, 5 pour explorer, 15 pour pratiquer"></div>
       </div>
     </section>
 
@@ -91,13 +95,7 @@
           <p>Réécoutez votre voix à côté du modèle, et recommencez autant que vous voulez. Personne ne regarde.</p>
           <p><span class="tag p">Premium</span></p>
         </div>
-        <div class="card heard">
-          <p class="muted">Ce que j’ai entendu</p>
-          <p class="words" lang="en"><span class="lost">How</span> <span>do</span> <span>I</span> <span class="lost">get</span> <span>to</span> <span>the</span> <span>museum?</span></p>
-          <p class="small muted">5 mots entendus sur 7.</p>
-          <p class="coach">Je n’ai pas entendu 2 mots. Commençons par « How ».</p>
-          <button class="play" type="button" data-sound="assets/museum.m4a">Écouter le modèle</button>
-        </div>
+        <div class="phone"><img src="assets/screens/heard.webp" width="640" height="1385" loading="lazy" alt="Les mots entendus en vert, les mots perdus en rouge, et le conseil du coach"></div>
       </div>
     </section>
 
@@ -110,13 +108,7 @@
           <p>Elle corrige au plus une erreur par réplique, celle qui compte. Et si vous débutez, « Un coup de pouce » vous propose quoi dire.</p>
           <p><span class="tag p">Premium</span></p>
         </div>
-        <div class="card chat">
-          <div class="goal"><b>Trouver quel bus prendre et où acheter un ticket.</b><ul><li>Demander quel bus prendre</li><li class="done">Demander où acheter un ticket</li></ul></div>
-          <p class="b ai" lang="en">Hi! Are you waiting for the bus too?</p>
-          <p class="b me" lang="en">Yeah, I wait for the bus. Where can I buy a ticket?</p>
-          <p class="fix"><b>I’m waiting for the bus.</b> Pour ce qui se passe maintenant, on utilise la forme en -ing.</p>
-          <p class="b ai" lang="en">Sure, I can help! Tickets are sold at the machine here at the stop.</p>
-        </div>
+        <div class="phone"><img src="assets/screens/conversation.webp" width="640" height="1385" loading="lazy" alt="Une conversation avec l’IA à l’arrêt de bus, avec ses objectifs et une correction"></div>
       </div>
     </section>
 
@@ -124,16 +116,12 @@
       <div class="wrap">
         <div class="text">
           <p class="said">« J’oublie tout »</p>
-          <h2>Vos phrases reviennent vous voir</h2>
+          <h2>Un carnet qui vous rafraîchit la mémoire</h2>
           <p>Vos phrases vont dans votre carnet, et vos erreurs avec. SayMore vous les fait réviser plus tard, pour qu’elles restent.</p>
           <p>Vous retrouvez aussi vos conversations, à relire et à réécouter.</p>
           <p><span class="tag p">Premium</span></p>
         </div>
-        <div class="card review">
-          <p class="muted">Phrase d’hier</p>
-          <p class="q" lang="en">I think I took a wrong turn.</p>
-          <details><summary>Voir la traduction</summary><p lang="fr">Je crois que j’ai pris le mauvais tournant.</p></details>
-        </div>
+        <div class="phone"><img src="assets/screens/review.webp" width="640" height="1385" loading="lazy" alt="Une phrase passée revient en révision : « Do you remember? »"></div>
       </div>
     </section>
 
@@ -141,13 +129,12 @@
       <div class="wrap">
         <div class="text">
           <p class="said">« Je lâche toujours »</p>
-          <h2>La phrase vient à vous</h2>
+          <h2>Un petit rappel, et c’est parti</h2>
           <p>Choisissez vos jours et votre heure. Le rappel contient déjà la phrase et sa traduction : vous avez commencé avant même d’ouvrir l’app.</p>
           <p>Votre série de jours grandit, une minute après l’autre.</p>
           <p><span class="tag">Gratuit</span></p>
         </div>
-        <div><img class="sunny" src="assets/sun.png" width="380" height="320" alt="">
-        <div class="card notif"><img src="assets/icon.png" width="46" height="46" alt=""><div><b>Votre phrase du jour 💬</b><p>« Would you mind showing me on the map? »<br>(Ça vous dérange de me montrer sur la carte ?)<br>Écoutez-la, puis dites-la à voix haute : 1 minute.</p></div></div></div>
+        <div class="phone"><img src="assets/screens/reminder.webp" width="640" height="1385" loading="lazy" alt="Le rappel sur l’écran verrouillé, avec la phrase du jour et sa traduction"></div>
       </div>
     </section>
 
@@ -200,7 +187,7 @@
       <h2>Votre première phrase prend une minute.</h2>
       <span class="cta when-soon">Bientôt sur l’App Store</span><a class="cta when-live" href="https://apps.apple.com/app/id6825718976">Télécharger dans l’App Store</a>
       <p class="small">Pour iPhone. La phrase du jour est gratuite, sans compte à créer.</p>
-      <p class="thanks">Votre anglais vous remerciera.</p>
+      <p class="thanks">Alors, on s’y met ?</p>
       <img class="big" src="assets/dog-3.svg" width="240" height="310" alt="">
     </div></div>
   </main>
