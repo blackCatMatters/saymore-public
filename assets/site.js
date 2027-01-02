@@ -23,14 +23,11 @@
 (function () {
   var links = Array.from(document.querySelectorAll('nav.parts a[href^="#"]'));
   var parts = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
-  // On a narrow phone the row slides: keep the marked link in sight.
-  function show(a) { var row = a.parentNode; row.scrollLeft = a.offsetLeft - row.offsetLeft - 40; }
-  document.querySelectorAll('nav.parts [aria-current="page"]').forEach(show);
   function mark() {
     var now = -1;
     parts.forEach(function (p, i) { if (p.getBoundingClientRect().top < innerHeight * 0.4) now = i; });
     links.forEach(function (a, i) {
-      if (i === now) { if (!a.hasAttribute('aria-current')) { a.setAttribute('aria-current', 'true'); show(a); } } else a.removeAttribute('aria-current');
+      if (i === now) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
     });
   }
   addEventListener('scroll', mark, { passive: true });
