@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SayMore – Confidentialité / Privacy</title>
   <meta name="description" content="Politique de confidentialité de l'application SayMore / SayMore app privacy policy.">
+  <link rel="canonical" href="https://saymore.blackcatmatters.com/privacy/">
+  <meta name="theme-color" content="#F8F5EC">
   <link rel="icon" href="../assets/icon.png">
   <link rel="stylesheet" href="../assets/site.css">
   <style>
@@ -20,6 +22,7 @@
   </style>
 </head>
 <body>
+<a class="skip" data-only="fr" lang="fr" href="#main">Aller au contenu</a><a class="skip" data-only="en" lang="en" href="#main">Skip to content</a>
 <header><div class="wrap">
   <a class="mark" data-only="fr" href="../"><img class="bub" src="../assets/bubbles.png" width="246" height="184" alt=""><img src="../assets/wordmark.png" width="360" height="102" alt="SayMore, accueil"></a>
   <a class="mark" data-only="en" href="../en/"><img class="bub" src="../assets/bubbles.png" width="246" height="184" alt=""><img src="../assets/wordmark.png" width="360" height="102" alt="SayMore, home"></a>
@@ -27,7 +30,7 @@
   <nav class="parts" data-only="en" aria-label="The site"><a href="../en/#how">The app</a><a href="../en/#premium">Free and Premium</a><a href="../en/#faq">Questions</a><a href="../en/support/">Support</a></nav>
   <a class="lang" data-only="fr" href="#en" hreflang="en" lang="en">English</a><a class="lang" data-only="en" href="#fr" hreflang="fr" lang="fr">Français</a>
 </div></header>
-<main>
+<main id="main">
 <section id="fr" lang="fr" data-only="fr">
   <div class="top"><div class="wrap">
   <h1>Politique de confidentialité de SayMore</h1>
@@ -275,7 +278,7 @@
 <footer><div class="wrap">
   <a class="mark" data-only="fr" href="../"><img class="bub" src="../assets/bubbles.png" width="246" height="184" alt=""><img src="../assets/wordmark.png" width="360" height="102" alt="SayMore, accueil"></a>
   <a class="mark" data-only="en" href="../en/"><img class="bub" src="../assets/bubbles.png" width="246" height="184" alt=""><img src="../assets/wordmark.png" width="360" height="102" alt="SayMore, home"></a>
-  <span>© 2026 FALCO</span>
+  <span>© 2027 FALCO</span>
   <a data-only="fr" href="../assistance/">Assistance</a><a data-only="en" href="../en/support/">Support</a>
   <a data-only="fr" href="#fr">Confidentialité</a><a data-only="en" href="#en">Privacy</a>
   <a data-only="fr" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Conditions d’utilisation</a><a data-only="en" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
@@ -296,7 +299,8 @@
       root.lang = l;
       window.scrollTo(0, 0);
     }
-    window.addEventListener('hashchange', show);
+    // Only #fr and #en change the language: "skip to content" (#main) keeps the one shown.
+    window.addEventListener('hashchange', function () { if (/^#(fr|en)$/.test(location.hash)) show(); });
     show();
   })();
 </script>
